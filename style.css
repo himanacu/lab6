@@ -1,0 +1,154 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 20px;
+}
+
+header {
+    height: 350px;
+    background: #9A3412;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1, h2, h3 {
+    font-family: 'Abril Fatface', cursive;
+    color: #9A3412;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+    .menu a {
+        text-decoration: none;
+        color: #9A3412;
+        font-weight: bold;
+    }
+
+        .menu a:hover {
+            text-decoration: underline;
+        }
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+ul, ol {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #9A3412;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    color: #9A3412;
+}
+
+tr:nth-child(even) {
+    background-color: #FFF7ED;
+}
+
+.scheme {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
+
+form {
+    background: #f2f2f2;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input[type=range] {
+    width: 100%;
+}
+
+.member img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .menu li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .member {
+        display: block;
+    }
+}
+
+header h1 {
+    color: white;
+}
+
+header .menu a {
+    color: white;
+}
+@media (max-width: 375px) {
+
+    .menu li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    header {
+        padding: 20px;
+        height: auto;
+    }
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 300px;
+    }
+
+    .member {
+        text-align: center;
+    }
+    .team {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+}
